@@ -2,7 +2,6 @@
 
 Programa para Windows que reúne en un solo lugar el trabajo diario de la bedelía del bachillerato tecnológico de ÁNIMA.
 
-> [!NOTE]
 > **Todavía no hay una versión para descargar.** Cuando esté lista, va a aparecer en [Versiones](https://github.com/tommmpy/bedelia-anima-versiones/releases).
 
 ## Para quién es
